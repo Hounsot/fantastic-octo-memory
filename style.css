@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #000000;
+  min-height: 100vh;
+  height: fit-content;
+  gap: 100px;
+  overflow: hidden;
+  @media screen and (max-width: 1024px) {
+    height: fit-content;
+    gap: 0;
+  }
+}
+h1 {
+  color: #ff10b7;
+  font-family: "Amatic SC", cursive;
+  text-align: center;
+  font-size: 115px;
+  z-index: 10000;
+  @media screen and (max-width: 1024px) {
+    font-size: 70px;
+  }
+}
+#ribbon {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) rotate(-9deg);
+  width: 2370px;
+  z-index: 100;
+  height: auto;
+  @media screen and (max-width: 1024px) {
+    width: 1870px;
+    bottom: 100px;
+  }
+}
+.windows-container {
+  position: absolute;
+  z-index: 1;
+  display: grid;
+  width: 100%;
+  top: 10%;
+  gap: 50px;
+  justify-content: center;
+  @media screen and (max-width: 1024px) {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}
+.table-container {
+  position: relative;
+  width: 1027px;
+  height: 679px;
+  @media screen and (max-width: 1024px) {
+    width: 100%;
+  }
+}
+.table-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  @media screen and (max-width: 1024px) {
+    width: 900px;
+    height: auto;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+.window {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+}
+.vignette {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(360deg, #000 20.36%, rgba(0, 0, 0, 0) 84.75%);
+  z-index: 10;
+  @media screen and (max-width: 1024px) {
+    background: linear-gradient(360deg, #000 20.36%, rgba(0, 0, 0, 0) 50.75%);
+    display: block;
+  }
+}
+.hands-and-table {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  align-items: flex-end;
+  max-width: 1700px;
+  @media screen and (max-width: 1024px) {
+    flex-direction: column;
+    align-items: center;
+  }
+  #hands {
+    overflow: hidden;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -100px;
+    img {
+      max-width: 100%;
+      @media screen and (max-width: 1024px) {
+        max-width: 80%;
+      }
+    }
+    @media screen and (max-width: 1024px) {
+      transform: rotate(180deg) scaleX(-1);
+      align-items: flex-start;
+      height: 500px;
+    }
+  }
+  #table {
+    z-index: 10;
+    /* width: 1027px; */
+    padding-bottom: 80px;
+    width: 907px;
+    @media screen and (max-width: 1024px) {
+      width: 100%;
+    }
+  }
+}
